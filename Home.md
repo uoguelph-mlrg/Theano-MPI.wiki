@@ -1,6 +1,6 @@
 Welcome to the Theano-MPI wiki!
 
-Referencing the BVLC caffe model zoo, several models, including AlexNet, GoogLeNet, VGGNet-16layer, VGGNet-11layer and a customized MLP, are currently implemented in Theano. If you want to use the framework to accelerate you own model, follow the steps below.
+Referencing the BVLC caffe model zoo, several models, including AlexNet, GoogLeNet, VGGNet-16layer, VGGNet-11layer and a customized MLP, are currently implemented in the framework. If you want to use the framework to accelerate you own model, follow the steps below.
 
 1. Change the value of key `model` to `customized` in the /run/config.yaml file.
 
