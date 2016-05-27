@@ -15,7 +15,7 @@ Referencing the [BVLC caffe model zoo](https://github.com/BVLC/caffe/wiki/Model-
   - LRN: local response normalization layer
   - Softmax: softmax categorical output layer
 
-4. You are welcome redefine layers or import layer definition from other deep learning framework, e.g., lasagne, eras, block, etc, as long as the parameters are finally exposed as an attribute of the model class, i.e. self.params, in the form of a list of Theano shared variable.
+4. You are welcome to redefine layers or import layer definition from other deep learning framework, e.g., lasagne, eras, block, etc, as long as the parameters are finally exposed as an attribute of the model class, i.e. self.params, in the form of a list of Theano shared variable.
 
 
 
