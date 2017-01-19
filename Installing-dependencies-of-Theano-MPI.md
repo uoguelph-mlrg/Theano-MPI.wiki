@@ -72,6 +72,6 @@ pyzmq can be built from source release [here](https://github.com/zeromq/libzmq.g
 
 NCCL can be built from source [here](https://github.com/NVIDIA/nccl) against your CUDA Installation.
 
-CUDNN is available for downloading [here](https://developer.nvidia.com/cudnn).
+cuDNN is available for downloading [here](https://developer.nvidia.com/cudnn).
 
 libgpuarray and pygpu can be installed following the steps on [this site](http://deeplearning.net/software/libgpuarray/installation.html).
