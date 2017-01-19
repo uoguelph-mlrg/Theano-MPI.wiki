@@ -1,9 +1,4 @@
 
-[To be added]
-* OpenMPI
-* NCCL
-* libgpuarray & pygpu
-
 ## Install OpenMPI
 
 If OpenMPI is not currently installed, one can build it from source and install it locally with the following steps.
@@ -79,4 +74,4 @@ NCCL can be built from source [here](https://github.com/NVIDIA/nccl) against you
 
 CUDNN is available for downloading [here](https://developer.nvidia.com/cudnn).
 
-libgpuarray can be installed following the steps on [this site](http://deeplearning.net/software/libgpuarray/installation.html).
+libgpuarray and pygpu can be installed following the steps on [this site](http://deeplearning.net/software/libgpuarray/installation.html).
