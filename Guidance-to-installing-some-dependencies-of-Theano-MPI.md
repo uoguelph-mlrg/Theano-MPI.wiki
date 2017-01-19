@@ -1,0 +1,3 @@
+* OpenMPI
+* NCCL
+* libgpuarray & pygpu
