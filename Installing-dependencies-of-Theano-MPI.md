@@ -50,6 +50,9 @@ Then install mpi4py by
  $ python setup.py install --user
 ```
 
+After installing mpi4py, verify the mpi4py-OpenMPI linking with [check_mpi.py](https://github.com/jjmaldonis/mpi-parallelization/blob/master/check_mpi.py).
+
+
 ## Install Theano
 
 To install bleeding edge Theano, clone the [repo](https://github.com/Theano/Theano) and cd into it. Install it locally with pip:
