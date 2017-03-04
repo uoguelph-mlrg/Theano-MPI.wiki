@@ -35,7 +35,7 @@ Download the mpi4py release from [here](https://bitbucket.org/mpi4py/mpi4py/down
 # Open MPI example
 # ----------------
 [openmpi]
-mpi_dir              = /export/mlrg/hma02/.local/
+mpi_dir              = $(HOME)/.local/
 mpicc                = %(mpi_dir)s/bin/mpicc
 mpicxx               = %(mpi_dir)s/bin/mpicxx
 include_dirs         = %(mpi_dir)s/include
